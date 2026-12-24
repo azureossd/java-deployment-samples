@@ -20,7 +20,7 @@ dependencies {
     implementation 'org.springframework.boot:spring-boot-starter-websocket:4.2.1'
     implementation 'org.springframework.boot:spring-boot-starter-amqp:4.2.1'
     implementation 'org.springframework.boot:spring-boot-starter-reactor-netty:4.2.1'
-    runtimeOnly 'org.springframework.boot:spring-boot-devtools:4.2.0'
+    runtimeOnly 'org.springframework.boot:spring-boot-devtools:4.2.1'
     testImplementation 'org.springframework.boot:spring-boot-starter-test:4.2.1'
 }
 
